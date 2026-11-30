@@ -178,7 +178,7 @@
   @keyframes pulse { 0%,100% { opacity:1;transform:scale(1); } 50% { opacity:0.4;transform:scale(0.7); } }
 
   /* ===== MAGNETIC TITLE CHARS ===== */
-  h1 { font-family: 'Science Gothic', sans-serif; font-size: clamp(3rem, 7vw, 6.5rem); font-weight: 800; line-height: 1.0; letter-spacing: -0.04em; }
+  h1 { font-family: 'Science Gothic', sans-serif; font-size: clamp(2.2rem, 4.6vw, 3.6rem); font-weight: 700; line-height: 1.15; letter-spacing: -0.02em; }
   .gradient-text { background: linear-gradient(135deg, #fff 0%, var(--accent2) 50%, var(--accent) 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
 
   /* Char split for section titles */
@@ -220,13 +220,13 @@
   .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center; }
   .section-tag { font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--accent2); margin-bottom: 1rem; display: flex; align-items: center; gap: 12px; }
   .section-tag::before { content: ''; width: 30px; height: 1px; background: var(--accent2); }
-  .section-title { font-family: 'Science Gothic', sans-serif; font-size: clamp(2rem, 4vw, 3.2rem); font-weight: 800; line-height: 1.1; letter-spacing: -0.03em; margin-bottom: 1.5rem; }
+  .section-title { font-family: 'Science Gothic', sans-serif; font-size: clamp(1.5rem, 2.6vw, 2.1rem); font-weight: 700; line-height: 1.25; letter-spacing: -0.01em; margin-bottom: 1.2rem; }
   .about-text { color: var(--muted); line-height: 1.9; font-size: 1.02rem; }
   .about-text + .about-text { margin-top: 1rem; }
   .stats-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 2.5rem; }
   .stat-card { background: var(--glass); border: 1px solid var(--glass-border); border-radius: 16px; padding: 1.5rem; backdrop-filter: blur(10px); transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease; }
   .stat-icon { font-size: 1.2rem; color: var(--accent2); margin-bottom: 0.5rem; display: block; }
-  .stat-number { font-family: 'Science Gothic', sans-serif; font-size: 2.5rem; font-weight: 800; background: linear-gradient(135deg, var(--accent2), var(--accent)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+  .stat-number { font-family: 'Science Gothic', sans-serif; font-size: 1.9rem; font-weight: 700; background: linear-gradient(135deg, var(--accent2), var(--accent)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
   .stat-label { color: var(--muted); font-size: 0.85rem; margin-top: 4px; }
   .about-visual { position: relative; display: flex; align-items: center; justify-content: center; }
   .avatar-container { position: relative; width: 320px; height: 320px; }
@@ -253,7 +253,7 @@
   .skill-card:hover::before { opacity: 1; }
   .skill-icon { width: 48px; height: 48px; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; margin-bottom: 1.2rem; background: var(--glass); transition: all 0.35s cubic-bezier(0.34, 1.56, 0.64, 1); }
   .skill-card:hover .skill-icon { transform: rotateY(360deg) scale(1.1); background: linear-gradient(135deg, rgba(34,184,255,0.2), rgba(47,107,255,0.15)); box-shadow: 0 0 24px rgba(34,184,255,0.2); }
-  .skill-title { font-family: 'Science Gothic', sans-serif; font-weight: 700; font-size: 1.1rem; margin-bottom: 0.5rem; }
+  .skill-title { font-family: 'Science Gothic', sans-serif; font-weight: 600; font-size: 1rem; margin-bottom: 0.5rem; }
   .skill-desc { color: var(--muted); font-size: 0.88rem; line-height: 1.7; margin-bottom: 1.2rem; }
   .skill-tags { display: flex; flex-wrap: wrap; gap: 6px; }
   .skill-tag { background: rgba(255,255,255,0.05); border: 1px solid var(--glass-border); border-radius: 100px; padding: 3px 10px; font-size: 0.75rem; color: var(--muted); display: inline-flex; align-items: center; gap: 4px; }
@@ -268,7 +268,7 @@
   .exp-card { background: var(--glass); border: 1px solid var(--glass-border); border-radius: 20px; padding: 2rem; backdrop-filter: blur(10px); transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease; }
   .exp-card:hover { border-color: rgba(47,107,255,0.3); }
   .exp-meta { display: flex; align-items: flex-start; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.5rem; }
-  .exp-role { font-family: 'Science Gothic', sans-serif; font-size: 1.2rem; font-weight: 700; display: flex; align-items: center; gap: 8px; }
+  .exp-role { font-family: 'Science Gothic', sans-serif; font-size: 1.05rem; font-weight: 600; display: flex; align-items: center; gap: 8px; }
   .exp-role i { color: var(--accent2); font-size: 1rem; }
   .exp-date { font-size: 0.8rem; color: var(--accent2); background: rgba(34,184,255,0.1); border: 1px solid rgba(34,184,255,0.2); border-radius: 100px; padding: 3px 12px; display: inline-flex; align-items: center; gap: 5px; }
   .exp-date i { font-size: 0.7rem; }
@@ -296,7 +296,7 @@
   .project-tags { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 0.75rem; }
   .project-tag { background: rgba(255,255,255,0.045); border: 1px solid rgba(255,255,255,0.09); border-radius: 100px; padding: 2px 9px; font-size: 0.69rem; color: rgba(226,236,255,0.8); display: inline-flex; align-items: center; gap: 4px; }
   .project-tag i { font-size: 0.6rem; color: var(--accent2); }
-  .project-title { font-family: 'Science Gothic', sans-serif; font-size: 1.05rem; font-weight: 700; margin-bottom: 0.45rem; color: var(--text); display: flex; align-items: center; gap: 7px; line-height: 1.3; transition: color 0.3s; }
+  .project-title { font-family: 'Science Gothic', sans-serif; font-size: 0.98rem; font-weight: 600; margin-bottom: 0.45rem; color: var(--text); display: flex; align-items: center; gap: 7px; line-height: 1.3; transition: color 0.3s; }
   .project-title i { color: var(--accent2); font-size: 0.9rem; flex-shrink: 0; }
   .project-card:hover .project-title { color: var(--accent2); }
   .project-desc { color: var(--muted); font-size: 0.83rem; line-height: 1.7; flex: 1; }
@@ -309,7 +309,7 @@
   .resume-card:hover { transform: translateY(-6px); box-shadow: 0 24px 60px rgba(34,184,255,0.1); border-color: rgba(34,184,255,0.18); }
   .resume-content { display: flex; align-items: center; justify-content: space-between; gap: 2rem; flex-wrap: wrap; position: relative; z-index: 1; }
   .resume-info { flex: 1; min-width: 200px; }
-  .resume-info h3 { font-family: 'Science Gothic', sans-serif; font-size: 1.5rem; font-weight: 800; letter-spacing: -0.02em; color: var(--text); margin-bottom: 0.4rem; }
+  .resume-info h3 { font-family: 'Science Gothic', sans-serif; font-size: 1.25rem; font-weight: 700; letter-spacing: -0.01em; color: var(--text); margin-bottom: 0.4rem; }
   .resume-info p { color: var(--muted); font-size: 0.9rem; line-height: 1.6; }
   .resume-pills { display: flex; gap: 0.6rem; flex-wrap: wrap; margin-top: 1rem; }
   .resume-pill { display: inline-flex; align-items: center; gap: 5px; padding: 4px 12px; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); border-radius: 100px; font-size: 0.72rem; color: var(--muted); }
@@ -333,7 +333,7 @@
   .resume-modal { background: #08153a; border: 1px solid rgba(255,255,255,0.1); border-radius: 28px; padding: 2.5rem; max-width: 480px; width: 92%; position: relative; box-shadow: 0 40px 120px rgba(0,0,0,0.7), 0 0 80px rgba(34,184,255,0.08); animation: modalIn 0.35s cubic-bezier(0.34,1.56,0.64,1) both; }
   @keyframes modalIn { from { opacity:0; transform:scale(0.88) translateY(20px); } to { opacity:1; transform:scale(1) translateY(0); } }
   .rm-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1.8rem; }
-  .rm-title { font-family: 'Science Gothic', sans-serif; font-size: 1.25rem; font-weight: 800; color: var(--text); display: flex; align-items: center; gap: 9px; }
+  .rm-title { font-family: 'Science Gothic', sans-serif; font-size: 1.05rem; font-weight: 700; color: var(--text); display: flex; align-items: center; gap: 9px; }
   .rm-title i { color: var(--accent2); }
   .rm-close { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1); border-radius: 50%; width: 36px; height: 36px; display: flex; align-items: center; justify-content: center; cursor: none; color: var(--muted); font-size: 1rem; transition: all 0.2s; }
   .rm-close:hover { background: rgba(255,255,255,0.12); color: var(--text); }
@@ -416,7 +416,7 @@
   .link-icon { width: 40px; height: 40px; flex-shrink: 0; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 1.05rem; background: linear-gradient(135deg, rgba(34,184,255,0.14), rgba(47,107,255,0.12)); border: 1px solid rgba(34,184,255,0.2); color: var(--accent2); transition: transform 0.35s cubic-bezier(0.34,1.56,0.64,1); }
   .link-card:hover .link-icon { transform: rotate(-8deg) scale(1.08); }
   .link-info { flex: 1; min-width: 0; }
-  .link-name { font-family: 'Science Gothic', sans-serif; font-weight: 700; font-size: 0.92rem; text-transform: capitalize; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .link-name { font-family: 'Science Gothic', sans-serif; font-weight: 600; font-size: 0.88rem; text-transform: capitalize; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .link-sub { font-size: 0.72rem; color: var(--muted); margin-top: 2px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .link-arrow { color: rgba(226,236,255,0.2); font-size: 0.8rem; flex-shrink: 0; transition: all 0.25s ease; }
   .link-card:hover .link-arrow { color: var(--accent2); transform: translateX(3px); }
@@ -442,7 +442,7 @@
     .nav-links a { font-size: 1rem; padding: 0.5rem 0; display: flex; justify-content: center; }
     .hamburger { display: flex; }
     .hero-content { padding: 0.1rem 1rem 3rem; }
-    h1 { font-size: clamp(2.5rem, 12vw, 4rem); }
+    h1 { font-size: clamp(1.9rem, 8vw, 2.6rem); }
     .hero-sub { font-size: 0.95rem; }
     .hero-cta { flex-direction: column; align-items: center; }
     .btn { width: 100%; max-width: 280px; justify-content: center; }
@@ -466,9 +466,9 @@
     .links-grid { grid-template-columns: 1fr; }
   }
   @media (max-width: 480px) {
-    h1 { font-size: clamp(2rem, 10vw, 3.5rem); }
+    h1 { font-size: clamp(1.75rem, 8vw, 2.2rem); }
     .avatar-container { width: 220px; height: 220px; }
-    .section-title { font-size: clamp(1.4rem, 4vw, 3.2rem); }
+    .section-title { font-size: clamp(1.3rem, 5.5vw, 1.6rem); }
     .intro-section { padding: 2rem 1rem; }
     #about,#skills,#experience,#projects,#contact,#resume,#links { padding: 2rem 1rem; }
     .social-links { flex-wrap: wrap; gap: 12px; }
@@ -519,7 +519,7 @@
 
   <div class="hero-content">
     <div class="hero-badge gsap-fade-up"><span class="badge-dot"></span><i class="fas fa-circle-check" style="font-size:0.7rem"></i> Available for work</div>
-    <h1 class="gsap-fade-up">Syed<br><span class="gradient-text">Mubashir Ali</span></h1>
+    <h1 class="gsap-fade-up">Syed <span class="gradient-text">Mubashir Ali</span></h1>
     <p class="hero-sub gsap-fade-up">Web Developer in Karachi — CMS Web Developer specializing in WordPress, Shopify & Squarespace — crafting high-performance, conversion-focused digital experiences for global clients.</p>
     <div class="hero-role gsap-fade-up"><i class="fas fa-location-dot"></i> Best Web Developer in Karachi · WordPress &amp; CMS Developer</div>
     <div class="hero-cta gsap-fade-up">
