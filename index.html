@@ -137,8 +137,19 @@
   nav { position: fixed; top: 0; width: 100%; z-index: 100; padding: 1.2rem 3rem; display: flex; align-items: center; justify-content: space-between; background: rgba(3,8,23,0.6); backdrop-filter: blur(20px); border-bottom: 1px solid var(--glass-border); transition: all 0.4s; }
   .nav-logo { display: inline-flex; align-items: center; justify-content: center; width: 60px; height: 60px; border-radius: 50%; overflow: hidden; border: 1px solid rgba(255,255,255,0.08); background: rgba(255,255,255,0.04); transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease; }
   .nav-logo svg { width: 100%; height: 100%; display: block; }
-  .profile-fallback { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-family: 'Science Gothic', sans-serif; font-weight: 800; color: #fff; background: linear-gradient(135deg, var(--accent), var(--accent2)); font-size: 1.1rem; letter-spacing: 0.02em; }
-  .avatar-inner .profile-fallback { font-size: 5rem; }
+.profile-fallback {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Science Gothic', sans-serif;
+    font-weight: 800;
+    color: #fff;
+    background: linear-gradient(283deg, #10192d, #3023a8);
+    font-size: 1.1rem;
+    letter-spacing: 0.02em;
+}  .avatar-inner .profile-fallback { font-size: 5rem; }
   .nav-links { display: flex; gap: 2.5rem; list-style: none; }
   .nav-links a { color: var(--muted); text-decoration: none; font-size: 0.85rem; letter-spacing: 0.05em; text-transform: uppercase; transition: color 0.3s; position: relative; display: flex; align-items: center; gap: 6px; overflow: hidden; font-family: 'Science Gothic', sans-serif; }
   .nav-links a i { font-size: 0.75rem; opacity: 0.7; }
@@ -1075,7 +1086,7 @@
         img.removeEventListener('error', handler);
         var d = document.createElement('div');
         d.className = 'profile-fallback';
-        d.textContent = 'SM';
+        d.textContent = 'Syed Mubashir';
         img.replaceWith(d);
       }
     });
